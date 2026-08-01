@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+data/db.json
+.env
+.env.local
+npm-debug.log*
+.DS_Store
+
+# User-uploaded ad creatives (keep the seeded sample files)
+public/uploads/*
+!public/uploads/sample-*
